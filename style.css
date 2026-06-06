@@ -1,0 +1,16 @@
+button{
+  border-radius: 5px;
+  background-color: rgb(246, 180, 162);
+  display: flex;
+  color: rgb(9, 9, 31);
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px;
+  margin-bottom: 5px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.2);
+}
+.quiz-box{
+background-color: #C4F5DA;
+width: 600px;
+}
